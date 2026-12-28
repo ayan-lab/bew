@@ -1,0 +1,26 @@
+<!-- CLOUDINARY_CLOUD_NAME=dqhnt5mus
+CLOUDINARY_API_KEY=832697712541661
+CLOUDINARY_API_SECRET=4KPdmWLZVyg2OLrlaBzTC2duWGQ
+
+# db service
+DATABASE_URL=postgresql://postgres.wcjqsfpbzfoofxpiabuy:bamseq-3bynwa-genfuJ@aws-1-ap-northeast-1.pooler.supabase.com:6543/postgres
+
+# client
+CLIENT_URL=http://localhost:5173
+
+PORT=5000
+
+# cache service
+REDIS_URL=redis://default:zo9cZO8DEQT9CdIImxrqM3ws0kr8XiEH@leaf-happening-fiery-85745.db.redis.io:12912
+
+# email service
+SENDING_KEY=14ef2138975e06fd2c9d823a706e89136d9c7fa8af249143a080992cd3980175
+TEMPLATE_ID=8462
+FROM_EMAIL=baidyaengineering@gmail.com
+REVIEW_TEMPLATE_ID=8474
+
+
+
+REVIEW_ACTION_SECRET=
+API_PUBLIC_URL=http://localhost:5000 -->
+
